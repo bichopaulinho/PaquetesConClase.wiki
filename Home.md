@@ -11,7 +11,7 @@ Welcome to the PaquetesConClase wiki!
 * [Doxygen](http://dirk.eddelbuettel.com/code/rcpp/html/index.html) de Rcpp para navegar por las clases existentes.
 * Archivo compilación con llamadas a `devtools`.
 * `Makevars` (ref a writting R extensions) para una librería estática (ojo añadir flag `-fPIC`). Opción b) copiar el código en `src`.
-* Bibliotecas de algoritmos de Machine Learning implementados en `C++`: `xgboost` (con paquete R), `vowpalWabbit`, `TensorFlow`, [MXNet](http://mxnet.readthedocs.org/en/latest/), [libsvn](https://github.com/cjlin1/libsvm).
+* Bibliotecas de algoritmos de Machine Learning implementados en `C++`: `xgboost` (con paquete R), `vowpalWabbit`, `TensorFlow`, [MXNet](http://mxnet.readthedocs.org/en/latest/), [libsvn](https://github.com/cjlin1/libsvm), [COIN: librerías optimización](http://www.coin-or.org/projects/) [Ipoptr](http://www.coin-or.org/projects/Ipopt.xml).
 * [Librerías de R que usan C++ con Rcpp](http://dirk.eddelbuettel.com/code/rcpp.cranusers.html): destacadas: [`RStan`](https://github.com/stan-dev/stan), Hadley: `dplyr`, `tidyr`, `readr`
 
 ## Cosas que podemos hacer (o no)
@@ -19,5 +19,6 @@ Welcome to the PaquetesConClase wiki!
 * Ejemplo usando: `source_cpp`
 * Uso de `[[Rcpp::Depends]]` con `RcppEigen`.
 * Copiar plantilla con logos para mostrar los ejemplos de R (tipo R Notebook).
-* Ejemplo gradient descent con datos.
+* Ejemplo gradient descent con datos + interesantes.
+* 
 
