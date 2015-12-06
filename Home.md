@@ -8,9 +8,11 @@ Welcome to the PaquetesConClase wiki!
 * Tienes que compilar tu librería con el gcc de las Rtools. No vale compilador Visual Studio
 * Interacción con `Roxygen2` (generación automática de `NAMESPACE` y `doc/*.md`).
 * Archivo `DESCRIPTION` y `NAMESPACE`. 
+* Doxygen de Rcpp para navegar por las clases existentes.
+* Archivo compilación con llamadas a `devtools`
 
 ## Cosas que podemos hacer (o no)
-* `RCPP_MODULE`. Hacer en el paquete un ejemplo con module.
+* `RCPP_MODULE`. Hacer en el paquete un ejemplo con module. (`RCPP_EXPORT_CLASS`)
 * Ejemplo usando: `source_cpp`
 * Uso de `[[Rcpp::Depends]]` con `RcppEigen`.
 * Copiar plantilla con logos para mostrar los ejemplos de R (tipo R Notebook).
