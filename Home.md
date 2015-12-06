@@ -10,6 +10,7 @@ Welcome to the PaquetesConClase wiki!
 * Archivo `DESCRIPTION` y `NAMESPACE`. 
 * Doxygen de Rcpp para navegar por las clases existentes.
 * Archivo compilación con llamadas a `devtools`.
+* `Makevars` (ref a writting R extensions) para una librería estática (ojo añadir flag `-fPIC`). Opción b) copiar el código en `src`.
 
 ## Cosas que podemos hacer (o no)
 * `RCPP_MODULE`. Hacer en el paquete un ejemplo con module. (`RCPP_EXPORT_CLASS`)
