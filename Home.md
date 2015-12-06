@@ -10,7 +10,7 @@ Welcome to the PaquetesConClase wiki!
 * Archivo `DESCRIPTION` y `NAMESPACE`. 
 
 ## Cosas que podemos hacer (o no)
-* Rcpp_module. Hacer en el paquete un ejemplo con module.
+* `RCPP_MODULE`. Hacer en el paquete un ejemplo con module.
 * Ejemplo usando: `source_cpp`
 * Uso de `[[Rcpp::Depends]]` con `RcppEigen`.
 * Copiar plantilla con logos para mostrar los ejemplos de R (tipo R Notebook).
