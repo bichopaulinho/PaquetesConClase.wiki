@@ -20,5 +20,5 @@ Welcome to the PaquetesConClase wiki!
 * Uso de `[[Rcpp::Depends]]` con `RcppEigen`.
 * Copiar plantilla con logos para mostrar los ejemplos de R (tipo R Notebook).
 * Ejemplo gradient descent con datos + interesantes.
-* 
+* Optimizar función genérica de R (pasarle un function).
 
