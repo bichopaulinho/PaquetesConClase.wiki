@@ -8,9 +8,11 @@ Welcome to the PaquetesConClase wiki!
 * Tienes que compilar tu librería con el gcc de las Rtools. No vale compilador Visual Studio
 * Interacción con `Roxygen2` (generación automática de `NAMESPACE` y `doc/*.md`).
 * Archivo `DESCRIPTION` y `NAMESPACE`. 
-* Doxygen de Rcpp para navegar por las clases existentes.
+* [Doxygen](http://dirk.eddelbuettel.com/code/rcpp/html/index.html) de Rcpp para navegar por las clases existentes.
 * Archivo compilación con llamadas a `devtools`.
 * `Makevars` (ref a writting R extensions) para una librería estática (ojo añadir flag `-fPIC`). Opción b) copiar el código en `src`.
+* Bibliotecas de algoritmos de Machine Learning implementados en `C++`: `xgboost` (con paquete R), `vowpalWabbit`, `TensorFlow`, [MXNet](http://mxnet.readthedocs.org/en/latest/), [libsvn](https://github.com/cjlin1/libsvm).
+* [Librerías de R que usan C++](http://dirk.eddelbuettel.com/code/rcpp.cranusers.html): destacadas: [`RStan`](https://github.com/stan-dev/stan), Hadley: `dplyr`, `tidyr`, `readr`
 
 ## Cosas que podemos hacer (o no)
 * `RCPP_MODULE`. Hacer en el paquete un ejemplo con module. (`RCPP_EXPORT_CLASS`)
